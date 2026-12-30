@@ -12,3 +12,7 @@ A small Windows 10/11 app that saves a screenshot into a folder for each game wh
 The app isn't code-signed, so Windows may show "Windows protected your PC" the first time you run it.
 
 No Pause key, or want to quit? See `START HERE.txt` in the folder.
+
+## Support
+
+Enjoying the app? You can [support me on Ko-fi](https://ko-fi.com/rdum89). Totally optional!
