@@ -8,7 +8,7 @@ A small Windows 10/11 app that saves a screenshot into a folder for each game wh
 
 - **One key:** press **Pause** and the picture is saved.
 - **Sorted by game:** each game gets its own folder.
-- **Quick to open:** a small preview appears at the bottom right. Click it to open the picture. If a game is full screen on your main screen, the preview waits until you leave the game.
+- **Quick to open:** a small preview appears at the bottom right. Click it to open the picture. It works for Windows snips (**Print Screen**) too, unless Windows already shows its own. If a game is full screen on your main screen, the preview waits until you leave the game.
 - **HDR-aware:** pictures from HDR screens are converted to look right on normal screens.
 - **Private:** no account and no network features. Your pictures stay on your PC unless you share them.
 
@@ -27,7 +27,7 @@ A screenshot includes everything on that screen, so close private chats first.
 ## Good to know
 
 - **No Pause key?** Right-click the camera icon and choose **Open config.ini**. Change `Hotkey=Pause` to `Hotkey=F12`, save, then exit the app and start it again.
-- **Don't want the preview?** Set `ShowNotification=false` in the same file.
+- **Don't want the preview?** Set `ShowNotification=Off` in the same file. `Snips` or `Pause` shows it for just one kind.
 - **To quit:** right-click the camera icon and choose **Exit**. If you can't see the icon, end **PauseScreenshot** in Task Manager.
 - **To update:** quit the app, then download and extract the new version.
 - **To uninstall:** quit the app and delete its folder. Your pictures are kept.
