@@ -4,14 +4,36 @@ A small Windows 10/11 app that saves a screenshot into a folder for each game wh
 
 **[Download the latest version](https://github.com/rdum89/PauseScreenshot/releases/latest)**
 
-1. Under **Assets**, click the `PauseScreenshot-...-win-x64.zip` file to download it.
+## What it does
+
+- **One key:** press **Pause** and the picture is saved.
+- **Sorted by game:** each game gets its own folder.
+- **Quick to open:** a small preview appears at the bottom right. Click it to open the picture. If a game is full screen on your main screen, the preview waits until you leave the game.
+- **HDR-aware:** pictures from HDR screens are converted to look right on normal screens.
+- **Private:** no account and no network features. Your pictures stay on your PC unless you share them.
+
+## How to install
+
+1. Under **Assets** on the download page, click the `PauseScreenshot-...-win-x64.zip` file to download it.
 2. Right-click the downloaded zip and choose **Extract All**.
 3. Open the extracted folder and double-click `PauseScreenshot.exe`.
-4. Press **Pause/Break** to take a screenshot. It saves to `Pictures\Screenshots`.
+4. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. This appears because the app isn't code-signed.
+5. Press **Pause/Break** to take a screenshot. It saves to `Pictures\Screenshots`.
 
-The app isn't code-signed, so Windows may show "Windows protected your PC" the first time you run it.
+**No window opens.** The app runs in the background with a camera icon near the clock. The icon may be behind the **^** arrow.
 
-No Pause key, or want to quit? See `START HERE.txt` in the folder.
+A screenshot includes everything on that screen, so close private chats first.
+
+## Good to know
+
+- **No Pause key?** Right-click the camera icon and choose **Open config.ini**. Change `Hotkey=Pause` to `Hotkey=F12`, save, then exit the app and start it again.
+- **Don't want the preview?** Set `ShowNotification=false` in the same file.
+- **To quit:** right-click the camera icon and choose **Exit**. If you can't see the icon, end **PauseScreenshot** in Task Manager.
+- **To update:** quit the app, then download and extract the new version.
+- **To uninstall:** quit the app and delete its folder. Your pictures are kept.
+- **Games run as administrator** may not respond to the Pause key.
+
+There is more help in `START HERE.txt` and `README.md` inside the download.
 
 ## Support
 
