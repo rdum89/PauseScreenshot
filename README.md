@@ -2,7 +2,7 @@
 
 A small Windows 10/11 app that saves a screenshot into a folder for each game when you press **Pause/Break**.
 
-![Pressing Pause in a game, the preview that appears, and a folder for each game](assets/demo.gif)
+![Pressing Pause, the preview that appears, and the folders the pictures are sorted into](assets/demo.gif)
 
 **[Download the latest version](https://github.com/rdum89/PauseScreenshot/releases/latest)**
 
