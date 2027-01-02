@@ -16,7 +16,7 @@ A small Windows 10/11 app that saves a screenshot into a folder for each game wh
 
 ## Compared with Windows
 
-Xbox Game Bar saves its screenshots in one Captures folder. PauseScreenshot gives each game its own folder. Snipping Tool is better if you want to select part of the screen or draw on a picture, and it has an HDR option too. The NVIDIA App also groups captures by game.
+Xbox Game Bar saves its screenshots in one Captures folder. PauseScreenshot gives each game its own folder.
 
 **Light on your PC:** in a test on one Windows 11 PC, it used about 9 seconds of processor time in 11 hours.
 
