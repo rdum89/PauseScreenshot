@@ -14,6 +14,12 @@ A small Windows 10/11 app that saves a screenshot into a folder for each game wh
 - **HDR-aware:** pictures from HDR screens are converted to look right on normal screens.
 - **Private:** no account and no network features. Your pictures stay on your PC unless you share them.
 
+## Compared with Windows
+
+Xbox Game Bar saves its screenshots in one Captures folder. PauseScreenshot gives each game its own folder. Snipping Tool is better if you want to select part of the screen or draw on a picture, and it has an HDR option too. The NVIDIA App also groups captures by game.
+
+**Light on your PC:** in a test on one Windows 11 PC, it used about 9 seconds of processor time in 11 hours.
+
 ## How to install
 
 1. Under **Assets** on the download page, click the `PauseScreenshot-...-win-x64.zip` file to download it.
