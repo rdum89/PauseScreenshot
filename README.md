@@ -1,6 +1,10 @@
 # rdScreenshot
 
-A small Windows 10/11 app that saves a screenshot into a folder for each game when you press **Pause/Break**.
+Take screenshots, sorted into a folder for each game.
+
+Part of [rd | works](https://rd-works.github.io). No ads, no accounts, no tracking. Built with AI, tested by me.
+
+Press **Pause/Break** to take one. It works on Windows 10 and 11.
 
 rdScreenshot used to be called PauseScreenshot. It is the same app with a new name.
 
@@ -27,8 +31,11 @@ Xbox Game Bar saves its screenshots in one Captures folder. rdScreenshot gives e
 1. Under **Assets** on the download page, click the `rdScreenshot-...-win-x64.zip` file to download it.
 2. Right-click the downloaded zip and choose **Extract All**.
 3. Open the extracted folder and double-click `rdScreenshot.exe`.
-4. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. This appears because the app isn't code-signed.
-5. Press **Pause/Break** to take a screenshot. It saves to `Pictures\Screenshots`.
+4. Press **Pause/Break** to take a screenshot. It saves to `Pictures\Screenshots`.
+
+**If Windows shows a warning:** Windows may say "Windows protected your PC" the first time you open it. That's because I don't have a paid signing certificate, which tells Windows who made an app. Choose **More info**, then **Run anyway**. If Smart App Control is on, Windows may block it without offering that choice.
+
+**To check your download is the real file first,** open PowerShell in its folder and run `Get-FileHash .\rdScreenshot-*.zip`. The result should match the `sha256` code next to the file on the [release page](https://github.com/rdum89/rdScreenshot/releases/latest).
 
 **No window opens.** The app runs in the background with a camera icon near the clock. The icon may be behind the **^** arrow.
 
@@ -47,4 +54,4 @@ There is more help in `START HERE.txt` and `README.md` inside the download.
 
 ## Support
 
-Enjoying the app? You can [support me on Ko-fi](https://ko-fi.com/rdworks). Totally optional!
+rdScreenshot is free. If it's been useful, you can leave [a small tip on Ko-fi](https://ko-fi.com/rdworks). It's completely optional.
