@@ -47,4 +47,4 @@ There is more help in `START HERE.txt` and `README.md` inside the download.
 
 ## Support
 
-Enjoying the app? You can [support me on Ko-fi](https://ko-fi.com/rdum89). Totally optional!
+Enjoying the app? You can [support me on Ko-fi](https://ko-fi.com/rdworks). Totally optional!
